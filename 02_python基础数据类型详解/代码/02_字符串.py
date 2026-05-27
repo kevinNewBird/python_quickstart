@@ -1,5 +1,9 @@
 # 1.字符串格式化
 import os.path
+import os
+# 如果是pycharm这类工具，需要配置在pycharm的环境变量里
+key = os.getenv("DASHSCOPE_API_KEY")
+print(key)
 
 print("-----------------字符串格式化-------------")
 ## 1.1.使用占位符
