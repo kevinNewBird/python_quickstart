@@ -1,9 +1,10 @@
 import re
 
 print("=" * 20, "1.branch condition -- ｜", "=" * 20)
-source = "expression express express powerful abcd expeceted\nline2 experence"
+source = "expression express express powerful abcd abcde expeceted\nline2 experence"
 exp_pattern = re.compile(r"\bexpress\b|\babcd\b")
 findall_ret = exp_pattern.findall(source)
+# 输出结果>>>   findall | result: ['express', 'express', 'abcd']
 print("findall | result:", findall_ret)
 
 print("=" * 20, "2.后向引用", "=" * 20)

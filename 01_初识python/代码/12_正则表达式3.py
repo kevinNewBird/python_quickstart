@@ -46,8 +46,8 @@ print("解析内容，文本：", soup.text)
 h1_tags = soup.find_all("h1")
 print("查找dom树里所有的标签：", h1_tags)
 form_letters = soup.find_all("form", class_="content_details")
-print("表单，clas s= content_details的提取结果类型:", type(form_letters))
-print("表单，clas s= content_details的提取结果:", form_letters)
+print("表单，class = content_details的提取结果类型:", type(form_letters))
+print("表单，class = content_details的提取结果:", form_letters)
 for element in form_letters:
     print("遍历表单： ", element.div.a.get_text(), element.div.a["href"])
 

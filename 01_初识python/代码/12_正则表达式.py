@@ -32,8 +32,17 @@ print("=" * 20, "3.findall vs finditer", "=" * 20)
 source = "expression express powerful abcd expeceted\nline2 experence"
 exp_pattern = re.compile(r"exp\w*")
 findall_ret = exp_pattern.findall(source)
+# 输出结果>>>  findall exp* result: ['expression', 'express', 'expeceted', 'experence']
 print("findall exp* result:", findall_ret)
 print("finditer exp* result:")
+# 输出结果>>>
+"""
+finditer exp* result:
+  -> start: 0 , end: 10 , result: expression
+  -> start: 11 , end: 18 , result: express
+  -> start: 33 , end: 42 , result: expeceted
+  -> start: 49 , end: 58 , result: experence
+"""
 # 左开右闭的区间范围
 for m in exp_pattern.finditer(source):
-    print("  ->", "start:", m.start(), ",", "end:", m.end(), ",", "resutl:", m.group())
+    print("  ->", "start:", m.start(), ",", "end:", m.end(), ",", "result:", m.group())

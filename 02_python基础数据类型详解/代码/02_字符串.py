@@ -62,14 +62,14 @@ print()
 print("-----------------字符串的替换和切割-------------")
 # 3.2.1.替换
 sr = "  我是谁，我来自哪里！！   \n  \t"
-print(sr.strip())
-print(sr.strip().strip("！"))
+print(sr.strip()) # 我是谁，我来自哪里！！
+print(sr.strip().strip("！")) # 我是谁，我来自哪里
 sr2 = "python_java_c_csharp_javascript"
-print(sr2.replace("_", "#"))
-print(sr2.replace("_", "#", 1))
+print(sr2.replace("_", "#")) # python#java#c#csharp#javascript
+print(sr2.replace("_", "#", 1)) # python#java_c_csharp_javascript
 # 3.2.2.切割
 sp = "python_java_c_csharp_javascript"
-print(sp.split("_"))
+print(sp.split("_")) # ['python', 'java', 'c', 'csharp', 'javascript']
 print()
 
 # 3.3.字符串的查找和判断
@@ -119,10 +119,10 @@ print("[{}]".format(s.center(30)))
 s = "I am Left"
 print("[{}]".format(s.ljust(30)))
 s = "I am Right"
-print("[{}]".format(s.rjust(30)))
+print("[{}]".format(s.rjust(30))) # [                    I am Right]
 
 # 排序
-print(sorted("a1b2cds"))
+print(sorted("a1b2cds")) # ['1', '2', 'a', 'b', 'c', 'd', 's']
 
 dic = {'name': 'a', 'age': 18}
 print("{name} ==== {age}".format_map(dic))
